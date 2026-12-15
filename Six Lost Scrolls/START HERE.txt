@@ -1,0 +1,33 @@
+THE SIX LOST SCROLLS
+Nalanda Edition  |  Windows 10 or 11, 64-bit
+
+1. Right-click the downloaded ZIP and choose Extract All.
+   Choose a short local path, such as C:\Games.
+2. Open the extracted Six Lost Scrolls folder and double-click Launchpad.exe.
+3. Select Play game. You can also create a desktop shortcut from the launchpad.
+
+Keep Launchpad.exe and the Game folder together. Move the entire folder before
+creating the shortcut. The game runs from this folder without an installer.
+This build is unsigned. Windows may show a publisher warning.
+
+F11 toggles fullscreen. Esc pauses the game.
+The launchpad uses your existing local game profile in
+%LOCALAPPDATA%\Leathmind\Part11Review. Your save is outside this folder.
+The ZIP contains no personal saves. Chotu's local hint files are included.
+
+NALANDA
+After the Collector fight, Meera runs toward the Last Library for 60 seconds.
+Change lanes with Left / Right or A / D. Use Up, W or Space to jump.
+Use Down or S to slide. Press Down in midair to drop quickly into a slide.
+You can also swipe. Collect keys and pages, jump rubble and slide under vines.
+If you miss a required move, complete it at the final gate.
+Choose Reunite with Dadu to finish the story.
+
+Each completed region unlocks its scarf and outfit in the wardrobe mirror
+in Dadu's study. Finish the run to earn Keeper of Dawn and Starweave.
+Collect all six keys in one run without stumbling to earn Eclipse.
+
+If the launchpad reports a missing file, extract the full ZIP again.
+The launchpad uses Microsoft .NET Framework 4.x. The game needs WebGL 2.
+A direct fallback is Game\SixLostScrolls.exe. Launchpad.exe is recommended
+for the existing save location and offline game settings.
